@@ -295,4 +295,20 @@ ul {
     min-width: 0;
     text-align: left;
   }
+  
 }
+/* Abstract button: machine learning paper only */
+details.ml-abstract summary {
+  display: inline-block;
+  padding: 4px 12px;
+  border: 1px solid var(--link);
+  border-radius: 4px;
+  color: var(--link);
+  font-size: 0.9em;
+  font-weight: 600;
+  cursor: pointer;
+}
+details.ml-abstract summary::after { content: " ▾"; }
+details.ml-abstract[open] summary::after { content: " ▴"; }
+details.ml-abstract summary:hover { background: var(--link); color: #fff; }
+details.ml-abstract p { margin-top: 0.6rem; }
