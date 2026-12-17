@@ -308,7 +308,4 @@ details.ml-abstract summary {
   font-weight: 600;
   cursor: pointer;
 }
-details.ml-abstract summary::after { content: " ▾"; }
-details.ml-abstract[open] summary::after { content: " ▴"; }
-details.ml-abstract summary:hover { background: var(--link); color: #fff; }
-details.ml-abstract p { margin-top: 0.6rem; }
+
